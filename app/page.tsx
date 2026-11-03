@@ -5,8 +5,8 @@ import { useEffect, useState } from "react";
 import { Qrwc } from "@q-sys/qrwc";
 
 
-const CORE_IP = "ws://10.130.61.195";
-const API_KEY = "09f55593-85b1-42e5-8c24-2b7d6bb93bbd";
+const CORE_IP = "ws://10.0.50.128";
+const API_KEY = "533761c7-ce7e-41b1-a5a2-066c7a820b8b";
 
 type Design = ({
   Gain: "gain" | "mute"
@@ -31,11 +31,16 @@ export default function Home() {
 
     (async () => {
       // STEP 1: CONNECT
-     
+      const q = await Qrwc.createQrwc<Design>({
+        host: ,
+        apiKey: ,
+      });
 
       // STEP 2: Update the UI from the Core
+
+
       //a) Set values upon connection to the Core
-      //b) Listen for updates fro mthe Core
+      //b) Listen for updates from the Core
 
       // Reconnection Logic
     })();
