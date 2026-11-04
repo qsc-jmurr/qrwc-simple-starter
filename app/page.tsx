@@ -32,8 +32,8 @@ export default function Home() {
     (async () => {
       // STEP 1: CONNECT
       const q = await Qrwc.createQrwc<Design>({
-        host: CORE_IP,
-        apiKey: API_KEY,
+        host: ,
+        apiKey: ,
       });
       instance = q;
       if (cancelled) return;
