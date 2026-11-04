@@ -32,13 +32,13 @@ export default function Home() {
     (async () => {
       // STEP 1: CONNECT
       const q = await Qrwc.createQrwc<Design>({
-        host: ,
-        apiKey: ,
+        host: CORE_IP,
+        apiKey: API_KEY,
       });
       instance = q;
       if (cancelled) return;
       if (!instance) { console.error("Failed to create QRWC instance"); return; }
-
+      setQrwc(instance);
 
       // STEP 2: Update the UI from the Core
       //a) Set values upon connection to the Core
@@ -55,6 +55,12 @@ export default function Home() {
 
   // STEP 3: Send Feedback from UI to the Core
   //a) Create functions for sending UI updates to the Core
+  const handleGainChange = (value: number) => {
+
+  }
+  const handleMuteToggle = () => {
+
+  }
   //b) Assign the functions to the UI elements
   
   // The UI is rendered below.
