@@ -35,17 +35,18 @@ export default function Home() {
         host: ,
         apiKey: ,
       });
+      instance = q;
+      if (cancelled) return;
+      if (!instance) { console.error("Failed to create QRWC instance"); return; }
+
 
       // STEP 2: Update the UI from the Core
-
-
       //a) Set values upon connection to the Core
       //b) Listen for updates from the Core
 
-      // Reconnection Logic
     })();
 
-    // Close the connection when the page goes away. (Already done.)
+    // Close the connection when the page goes away.
     return () => {
       cancelled = true;
       instance?.close();
