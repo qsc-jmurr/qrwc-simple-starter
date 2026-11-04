@@ -40,6 +40,7 @@ export default function Home() {
       if (!instance) { console.error("Failed to create QRWC instance"); return; }
       setQrwc(instance);
 
+
       // STEP 2: Update the UI from the Core
       //a) Set values upon connection to the Core
       //b) Listen for updates from the Core
